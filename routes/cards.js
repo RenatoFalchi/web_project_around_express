@@ -6,7 +6,7 @@ const cardsPath = path.join(__dirname, '..', 'data', 'cards.json');
 
 router.get('/', (req, res) => {
   fs.readFile(cardsPath, 'utf8', (err, data) => {
-    if(err) {
+    if (err) {
       res.status(500).send({ message: 'Erro ao let o arquive de cards' });
       return;
     }
